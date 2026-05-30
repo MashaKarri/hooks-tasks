@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hooks-tasks/static/css/main.e6c13ad2.css",
+    "main.js": "/hooks-tasks/static/js/main.5d9cc31d.js",
+    "index.html": "/hooks-tasks/index.html",
+    "main.e6c13ad2.css.map": "/hooks-tasks/static/css/main.e6c13ad2.css.map",
+    "main.5d9cc31d.js.map": "/hooks-tasks/static/js/main.5d9cc31d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5d9cc31d.js"
+  ]
+}
